@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [1201-ugly-number-iii](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/aryansune7-a11y/main_leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -181,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aryansune7-a11y/main_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
