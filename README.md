@@ -108,10 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryansune7-a11y/main_leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aryansune7-a11y/main_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
@@ -244,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
