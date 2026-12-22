@@ -124,12 +124,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0099-recover-binary-search-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryansune7-a11y/main_leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0099-recover-binary-search-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryansune7-a11y/main_leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0099-recover-binary-search-tree) |
 ## Backtracking
 |  |
 | ------- |
@@ -282,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/aryansune7-a11y/main_leetcode/tree/master/0099-recover-binary-search-tree) |
 ## Monotonic Stack
 |  |
 | ------- |
